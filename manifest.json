@@ -1,0 +1,7 @@
+{
+  "name": "BAND LOG",
+  "version": "1.0",
+  "description": "Busy/idle and repeater traffic logger with a 120-column duty-cycle timeline.",
+  "author": "@<github-kullanici-adiniz>",
+  "files": ["bandlog.c"]
+}
