@@ -12,7 +12,7 @@ history at a glance (2 minutes up to 2 hours depending on the selected time step
 ## Screenshots
 | Active Logging (145.520 MHz) | Paused / Quiet Channel (433.500 MHz) |
 | :---: | :---: |
-| ![BAND LOG active](screenshots/bandlog-active.jpg) | ![BAND LOG paused](screenshots/bandlog-paused.jpg) |
+| ![BAND LOG active](screenshots/bandlog-active.jpeg) | ![BAND LOG paused](screenshots/bandlog-paused.jpeg) |
 
 ### Features
 - **120-column duty-cycle timeline** (`COLOR_FAINT` idle, `COLOR_RX` low 1–25%, `COLOR_WARN` medium 26–65%, `COLOR_TX` heavy 66–100%)
