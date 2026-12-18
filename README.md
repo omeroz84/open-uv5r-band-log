@@ -9,6 +9,11 @@ When picking a clean simplex frequency, checking whether a repeater is actually 
 or tracking intermittent QRM, you can leave the radio unattended and see the channel's
 history at a glance (2 minutes up to 2 hours depending on the selected time step).
 
+## Screenshots
+| Active Logging (145.520 MHz) | Paused / Quiet Channel (433.500 MHz) |
+| :---: | :---: |
+| ![BAND LOG active](screenshots/bandlog-active.jpg) | ![BAND LOG paused](screenshots/bandlog-paused.jpg) |
+
 ### Features
 - **120-column duty-cycle timeline** (`COLOR_FAINT` idle, `COLOR_RX` low 1–25%, `COLOR_WARN` medium 26–65%, `COLOR_TX` heavy 66–100%)
 - **Selectable time step:** 1s, 5s, 10s, 30s, or 60s per bar (2 min – 2 hr window)
