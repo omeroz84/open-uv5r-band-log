@@ -294,9 +294,4 @@ static AppsResult_t tick(bool full)
 	return APPS_STAY;
 }
 
-USER_APP("BAND LOG", enter, key, tick, leave,
-         "UP/DN  TIME STEP\n"
-         "MENU   PAUSE/RUN\n"
-         "1      HIT BEEP\n"
-         "0      RESET\n"
-         "EXIT   LEAVE");
+USER_APP("BAND LOG", enter, key, tick, leave, "UP/DN  TIME STEP\nMENU   PAUSE/RUN\n1      HIT BEEP\n0      RESET\nEXIT   LEAVE");
